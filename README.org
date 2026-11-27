@@ -21,6 +21,8 @@ Se tudo correu bem, você deverá ter:
 O que o script acima /não/ faz:
 
 + Ele não instala o ~miniconda~. Para isso, baixar ele [[https://www.anaconda.com/download/success][aqui]] e instalar, mas cuidado: *durante a instalação, não sobreescreva o Python do sistema!!!*
+
+Para testar o ambiente virtual ~ilumpy~, coloque o notebook ~test_ilumpy.ipynb~ na pasta ~C:\JupyterLab~, clique no atalho ~JupyterLab~ no desktop, abra o notebook dentro do Jupyter Lab e execute todas as células em ordem. Se der algum problema, então algo não está certo.
   
 * Preciso fazer o ~ilumpy~ da turma do ano seguinte, o que fazer?
 
