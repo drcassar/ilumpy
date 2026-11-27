@@ -10,7 +10,7 @@ Versão atual: 2027-1
 
 Clonar este repositório em uma pasta qualquer.
 
-Executar o script ~instalar_ilumpy_windows.bat~ em um CMD como administrador.
+Executar o script ~instalar_ilumpy_windows.bat~ como administrador.
 
 Se tudo correu bem, você deverá ter:
 
