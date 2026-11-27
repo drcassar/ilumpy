@@ -3,7 +3,7 @@ REM ============================================================
 REM  Instala o ilumpy para TODOS os usuarios de uma maquina Windows.
 REM  Executar em um CMD como ADMINISTRADOR, dentro da pasta do
 REM  projeto (onde estao pyproject.toml e uv.lock).
-REM  Pre-requisito: Python 3.14 instalado "para todos os usuarios".
+REM  Pre-requisito: Python instalado "para todos os usuarios".
 REM ============================================================
 setlocal
 set "PY=C:\Program Files\Python314\python.exe"
