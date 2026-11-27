@@ -1,0 +1,109 @@
+[project]
+name = "ilumpy"
+version = "2027.1"
+description = "Ambiente Python da disciplina (kernel Jupyter 'ilumpy')"
+requires-python = ">=3.14,<3.15"
+dependencies = [
+    # Jupyter / kernel
+    "ipython",
+    "ipykernel",
+    "ipywidgets",
+    "jupyterlab",
+    "black",
+    # Base científica
+    "numpy",
+    "scipy",
+    "sympy",
+    "numdifftools",
+    "numexpr",
+    "bottleneck",
+    "uncertainties",
+    "lmfit",
+    # Dados e I/O
+    "pandas",
+    "openpyxl",
+    "xlrd",
+    "pandas-datareader",
+    "tabulate",
+    "h5py",
+    "tables",
+    "ucimlrepo",
+    "kagglehub[pandas-datasets]",
+    # Visualização
+    "matplotlib",
+    "seaborn",
+    "plotly",
+    "matplotlib-venn",
+    "python-ternary",
+    "vpython",
+    # Química / física
+    "mendeleev",
+    "chemparse",
+    "astropy",
+    # ML clássico, estatística, otimização
+    "scikit-learn",
+    "statsmodels",
+    "pingouin",
+    "formulaic",
+    "scikit-posthocs",
+    "pygam",
+    "optuna",
+    "deap",
+    "pyod",
+    "kneed",
+    "sktime",
+    "xgboost",
+    "catboost",
+    "lightgbm",
+    "pysr",
+    # Deep learning (CPU, ver [tool.uv.sources])
+    "torch",
+    "torchvision",
+    "lightning",
+    # Explicabilidade
+    "shap",
+    "shapiq",
+    "pyale",
+    "lime",
+    "interpret",
+    "dice-ml",
+    # Imagem / texto
+    "opencv-python",
+    "scikit-image",
+    "spacy",
+    "nltk",
+    # Grafos
+    "networkx",
+    "pydot",
+    "graphviz",
+    "pygraphviz",
+    # Diversos
+    "sphinx",
+    "nbsphinx",
+    "pyserial",
+    "chime",
+    "simpy",
+    "ipynbname",
+]
+
+[tool.uv]
+package = false
+# Resolver só para as plataformas que importam (lock mais rápido e menos falhas)
+environments = [
+    "sys_platform == 'win32'",
+    "sys_platform == 'linux'",
+]
+# Falha já no `uv lock` (no Linux) se faltar wheel de algum pacote para Windows ou Linux
+required-environments = [
+    "sys_platform == 'win32' and platform_machine == 'AMD64'",
+    "sys_platform == 'linux' and platform_machine == 'x86_64'",
+]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cpu" }]
+torchvision = [{ index = "pytorch-cpu" }]
