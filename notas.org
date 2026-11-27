@@ -1,0 +1,6 @@
+#+title: Notas
+
+Para a próxima verão, poderíamos colocar os seguintes módulos:
+
++ pyserial
+
