@@ -10,13 +10,17 @@ Versão atual: 2027-1
 
 Clonar este repositório em uma pasta qualquer.
 
-Executar o arquivo ~instalar_ilumpy_windows.bat~ em um CMD como administrador.
+Executar o script ~instalar_ilumpy_windows.bat~ em um CMD como administrador.
 
 Se tudo correu bem, você deverá ter:
 
 + Ambiente virtual instalado em ~C:\venv\ilumpy~
 + ~uv~ instalado no Python do sistema
 + Atalho para Jupyter Lab na pasta ~C:\Users\Public\Desktop\~ que abre direto no ambiente virtual do ~ilumpy~ na pasta ~C:\JupyterLab~
+
+O que o script acima /não/ faz:
+
++ Ele não instala o ~miniconda~. Para isso, baixar ele [[https://www.anaconda.com/download/success][aqui]] e instalar, mas cuidado: *durante a instalação, não sobreescreva o Python do sistema!!!*
   
 * Preciso fazer o ~ilumpy~ da turma do ano seguinte, o que fazer?
 
